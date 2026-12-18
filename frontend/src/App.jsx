@@ -62,7 +62,7 @@ export default function App() {
       setResult(data);
       setSelectedId(data.routes?.[0]?.id ?? null);
     } catch (e) {
-      setError(e.message + " Check that Django is running and that the location names are valid.");
+      setError(e.message + "");
     } finally { setLoading(false); }
   }
 
